@@ -28,7 +28,9 @@
 (use-package caml)
 
 ;; clojure stuff
-(use-package clojure-mode)
+(use-package clojure-mode
+  :config
+  (require 'flycheck-clj-kondo))
 (use-package cider :pin melpa-stable)
 (use-package cider-eval-sexp-fu)
 
@@ -54,6 +56,8 @@
 (use-package elisp-slime-nav)
 (use-package expand-region)
 (use-package find-file-in-project)
+(use-package flycheck-clj-kondo
+  :ensure t)
 (use-package flymake-cursor)
 (use-package flymake-easy)
 (use-package flymake-ruby)

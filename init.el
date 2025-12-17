@@ -32,8 +32,27 @@
  ;; If you edit it by hand, you could mess it up, so be careful.
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
+ '(magit-process-apply-ansi-colors t nil nil "Customized with use-package magit")
  '(package-selected-packages
-   '(yaml-mode which-key web-mode visual-regexp uuid use-package undo-fu typo tuareg swift-mode smex smartparens slime-company simple-httpd rustic robe restclient rainbow-mode pretty-symbols pkg-info paren-face paredit ox-reveal magit lsp-mode julia-mode json-mode indium ido-grid-mode ido-completing-read+ htmlize highlight haskell-mode haml-mode geiser-racket geiser-kawa geiser-chez fringe-helper flymake-ruby flymake-cursor find-file-in-project expand-region elisp-slime-nav doom-themes doom-modeline diminish company-pollen company-inf-ruby company-go cider-eval-sexp-fu cider cargo bundler atomic-chrome aggressive-indent ag ace-jump-mode ac-geiser)))
+   '(ace-jump-mode ag aggressive-indent all-the-icons avy bundler cider
+                   cider-eval-sexp-fu clean-aindent-mode coffee-mode
+                   company-go company-inf-ruby csv-mode diminish
+                   discover dockerfile-mode doom-modeline doom-themes
+                   elisp-slime-nav elixir-mode enh-ruby-mode es-mode
+                   exec-path-from-shell expand-region exunit eyebrowse
+                   find-file-in-project flycheck-clj-kondo
+                   flymake-coffee flymake-ruby fringe-helper geiser
+                   general ggtags haml-mode haskell-mode heex-ts-mode
+                   highlight ido-completing-read+ ido-grid-mode
+                   inf-elixir jq-mode js2-refactor json-mode
+                   load-env-vars magit markdown-mode motion-mode
+                   nix-mode paredit paren-face pkg-info poly-ansible
+                   powerline pretty-symbols processing-mode projectile
+                   rainbow-mode rbenv restclient robe rspec-mode
+                   rubocop selectrum skewer-mode slime-company
+                   smartparens smartscan smex sr-speedbar tuareg typo
+                   undo-fu undo-tree uuid vertico visual-regexp
+                   web-mode)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
